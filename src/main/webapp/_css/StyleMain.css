@@ -2,7 +2,8 @@
 
 
 *{
-	
+	list-style: none;
+	text-decoration: none;
 	box-sizing: border-box;
 }
 body{
@@ -32,4 +33,14 @@ img{
 hr{
 	border: 2px solid;
 	border-color: rgb(203, 211, 195);
+}
+footer ul{
+	display: flex;
+	justify-content: center;
+	
+
+}
+ul li a img{
+	width: 30px;
+	margin: 20px;
 }
